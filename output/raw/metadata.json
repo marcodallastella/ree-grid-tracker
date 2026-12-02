@@ -1,6 +1,6 @@
 {
-  "scrape_date": "2026-11-30",
-  "data_month": "2026-11",
+  "scrape_date": "2026-12-02",
+  "data_month": "2026-12",
   "data_source": "https://www.ree.es/es/clientes/generador/acceso-conexion/conoce-el-estado-de-las-solicitudes",
   "note": "Data updated monthly by REE, as of end of previous month",
   "total_nodes": 702,
