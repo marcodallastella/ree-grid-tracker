@@ -5369,6 +5369,30 @@ NODES,JUIA 220,12859,JUIA 220,220,42.02278847309,2.9008849152975,potencia_instal
 NODES,JUIA 220,12859,JUIA 220,220,42.02278847309,2.9008849152975,potencia_instalada,otras,Otras tecnologías,Con permisos,RdD,88
 NODES,JUIA 220,12859,JUIA 220,220,42.02278847309,2.9008849152975,potencia_instalada,otras,Otras tecnologías,Puesta en servicio,RdT,
 NODES,JUIA 220,12859,JUIA 220,220,42.02278847309,2.9008849152975,potencia_instalada,otras,Otras tecnologías,Puesta en servicio,RdD,156.26
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,capacidad_acceso,fotovoltaica,Fotovoltaica,En curso,RdT,
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,capacidad_acceso,fotovoltaica,Fotovoltaica,En curso,RdD,0.7
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,capacidad_acceso,fotovoltaica,Fotovoltaica,Con permisos,RdT,47
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,capacidad_acceso,fotovoltaica,Fotovoltaica,Con permisos,RdD,31
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,capacidad_acceso,fotovoltaica,Fotovoltaica,Puesta en servicio,RdT,
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,capacidad_acceso,fotovoltaica,Fotovoltaica,Puesta en servicio,RdD,8.4
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,capacidad_acceso,hibridacion,Hibridación,Puesta en servicio,RdT,
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,capacidad_acceso,hibridacion,Hibridación,Puesta en servicio,RdD,5.4
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,capacidad_acceso,termosolar,Termosolar,Puesta en servicio,RdT,
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,capacidad_acceso,termosolar,Termosolar,Puesta en servicio,RdD,22.5
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,capacidad_acceso,otras,Otras tecnologías,Puesta en servicio,RdT,47.66
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,capacidad_acceso,otras,Otras tecnologías,Puesta en servicio,RdD,
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,potencia_instalada,fotovoltaica,Fotovoltaica,En curso,RdT,
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,potencia_instalada,fotovoltaica,Fotovoltaica,En curso,RdD,0.7
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,potencia_instalada,fotovoltaica,Fotovoltaica,Con permisos,RdT,50
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,potencia_instalada,fotovoltaica,Fotovoltaica,Con permisos,RdD,32
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,potencia_instalada,fotovoltaica,Fotovoltaica,Puesta en servicio,RdT,
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,potencia_instalada,fotovoltaica,Fotovoltaica,Puesta en servicio,RdD,13.8
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,potencia_instalada,almacenamiento,Baterías,Con permisos,RdT,
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,potencia_instalada,almacenamiento,Baterías,Con permisos,RdD,8
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,potencia_instalada,termosolar,Termosolar,Puesta en servicio,RdT,
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,potencia_instalada,termosolar,Termosolar,Puesta en servicio,RdD,22.5
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,potencia_instalada,otras,Otras tecnologías,Puesta en servicio,RdT,47.66
+NODES,JUNEDA 220,12861,JUNEDA 220,220,41.530651959128,0.82822104530358,potencia_instalada,otras,Otras tecnologías,Puesta en servicio,RdD,
 NODES,LA ESPLUGA 220,12867,LA ESPLUGA 220,220,41.405092757251,1.1241544580443,capacidad_acceso,fotovoltaica,Fotovoltaica,Con permisos,RdT,86
 NODES,LA ESPLUGA 220,12867,LA ESPLUGA 220,220,41.405092757251,1.1241544580443,capacidad_acceso,fotovoltaica,Fotovoltaica,Con permisos,RdD,
 NODES,LA ESPLUGA 220,12867,LA ESPLUGA 220,220,41.405092757251,1.1241544580443,capacidad_acceso,hibridacion,Hibridación,Con permisos,RdT,112
